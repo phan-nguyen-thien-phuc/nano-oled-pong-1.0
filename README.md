@@ -1,1 +1,1 @@
-# nano-oled-pong-1.0
+# Nano OLED Pong 1.0
