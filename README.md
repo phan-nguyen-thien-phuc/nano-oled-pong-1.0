@@ -65,8 +65,25 @@ If you are an employer or a recruiter, please have fun looking around (and consi
 
 ```text
 nano-oled-pong-1.0/
-├── src/               # Arduino sketch (.ino)
-├── demo1.mp4          # Demo videos in the root directory
-├── demo2.mp4
-├── demo3.mp4
+├── src/                             # Arduino sketches (.ino)
+    ├── 01_or_led_test
+        ├── 01_or_led_test.ino
+    ├── 02_or_oled_hello
+        ├── 02_or_oled_hello.ino
+    ├── 03_oled_pong_demo
+        ├── 03_oled_pong_demo.ino
+├── 01_or_led_test_demo.mp4          # Demo videos in the root directory
+├── 02_or_oled_hello_demo.mp4
+├── 03_oled_pong_demo.mp4
 └── README.md
+```
+
+---
+
+## 🎥 Demo Videos
+
+Check out the clips in the repository root to see the progression from the initial button OR-logic test to the playable OLED Pong game!
+
+---
+
+For more inquiries, please contact me via LinkedIn: https://www.linkedin.com/in/phuc-phan-473995388/ or via Email: thienphuc.phan@outlook.com
